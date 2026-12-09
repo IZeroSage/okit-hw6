@@ -1,0 +1,22 @@
+$ vulture src
+src/ru/hse/client/Client.py:24: unused method 'get_account_manager' (60% confidence)
+src/ru/hse/OperationResponse.py:86: unused variable 'ACCOUNT_MANAGER_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:87: unused variable 'NO_USER_INCORRECT_PASSWORD_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:88: unused variable 'UNDEFINED_ERROR_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:90: unused variable 'INCORRECT_SESSION_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:91: unused variable 'SUCCEED_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:92: unused variable 'NO_MONEY_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:93: unused variable 'ENCODING_ERROR_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:94: unused variable 'ALREADY_INITIATED_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:95: unused variable 'NULL_ARGUMENT_EXCEPTION' (60% confidence)
+src/ru/hse/OperationResponse.py:163: unused attribute 'ACCOUNT_MANAGER_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:166: unused attribute 'NO_USER_INCORRECT_PASSWORD_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:169: unused attribute 'UNDEFINED_ERROR_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:173: unused attribute 'INCORRECT_SESSION_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:176: unused attribute 'SUCCEED_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:177: unused attribute 'NO_MONEY_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:178: unused attribute 'ENCODING_ERROR_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:181: unused attribute 'ALREADY_INITIATED_RESPONSE' (60% confidence)
+src/ru/hse/OperationResponse.py:184: unused attribute 'NULL_ARGUMENT_EXCEPTION' (60% confidence)
+
+Exit code: 3
